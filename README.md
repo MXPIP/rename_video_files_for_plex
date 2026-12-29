@@ -83,7 +83,7 @@ Plex (и большинство медиасерверов) не умеют на
 ## Установка
 
 ```bash
-git clone https://github.com/<ваш-логин>/rename_video_files_for_plex.git
+git clone https://github.com/MXPIP/rename_video_files_for_plex.git
 cd rename_video_files_for_plex
 ```
 
